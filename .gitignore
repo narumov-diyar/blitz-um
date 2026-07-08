@@ -1,0 +1,18 @@
+# Зависимости
+node_modules/
+
+# Сборка фронтенда
+client/dist/
+
+# Переменные окружения (секреты!)
+.env
+*.env
+
+# База данных SQLite (генерируется локально)
+server/prisma/dev.db
+server/prisma/dev.db-journal
+
+# Логи и системное
+*.log
+.DS_Store
+Thumbs.db
